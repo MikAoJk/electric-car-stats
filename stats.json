@@ -104,6 +104,14 @@
     "country": "Czech Republic"
   },
   {
+    "make": "Skoda",
+    "model": "Peaq",
+    "range_km": 634,
+    "price_nok": 639900,
+    "trunk_space_liters": 935,
+    "country": "Czech Republic"
+  },
+  {
     "make": "Smart",
     "model": "#5",
     "range_km": 540,
