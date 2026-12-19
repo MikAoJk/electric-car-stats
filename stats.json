@@ -8,6 +8,14 @@
     "country": "China"
   },
   {
+    "make": "Citroen",
+    "model": "e-C5 Aircross",
+    "range_km": 520,
+    "price_nok": 419900,
+    "trunk_space_liters": 651,
+    "country": "France"
+  },
+  {
     "make": "CUPRA",
     "model": "Tavascan",
     "range_km": 516,
@@ -32,11 +40,35 @@
     "country": "South Korea"
   },
   {
+    "make": "Hyundai",
+    "model": "IONIQ 9",
+    "range_km": 620,
+    "price_nok": 749900,
+    "trunk_space_liters": 908,
+    "country": "South Korea"
+  },
+  {
+    "make": "Kia",
+    "model": "EV5",
+    "range_km": 530,
+    "price_nok": 459900,
+    "trunk_space_liters": 566,
+    "country": "South Korea"
+  },
+  {
     "make": "Kia",
     "model": "EV6",
     "range_km": 528,
     "price_nok": 479900,
     "trunk_space_liters": 490,
+    "country": "South Korea"
+  },
+  {
+    "make": "Kia",
+    "model": "EV9",
+    "range_km": 563,
+    "price_nok": 749900,
+    "trunk_space_liters": 828,
     "country": "South Korea"
   },
   {
@@ -144,6 +176,14 @@
     "country": "United States"
   },
   {
+    "make": "Toyota",
+    "model": "bZ4X Touring",
+    "range_km": 591,
+    "price_nok": 539100,
+    "trunk_space_liters": 669,
+    "country": "Japan"
+  },
+  {
     "make": "Volkswagen",
     "model": "ID. Buzz",
     "range_km": 480,
@@ -166,6 +206,14 @@
     "price_nok": 642400,
     "trunk_space_liters": 605,
     "country": "Germany"
+  },
+  {
+    "make": "Volvo",
+    "model": "EX60",
+    "range_km": 616,
+    "price_nok": 649900,
+    "trunk_space_liters": 523,
+    "country": "Sweden"
   },
   {
     "make": "Zeekr",
