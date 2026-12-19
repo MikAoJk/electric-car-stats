@@ -3,7 +3,7 @@
     "make": "BYD",
     "model": "Sealion 7",
     "range_km": 500,
-    "price_nok": 469900,
+    "price_nok": 499900,
     "trunk_space_liters": 550,
     "country": "China"
   },
@@ -11,7 +11,7 @@
     "make": "CUPRA",
     "model": "Tavascan",
     "range_km": 516,
-    "price_nok": 489900,
+    "price_nok": 499900,
     "trunk_space_liters": 540,
     "country": "Spain"
   },
@@ -19,7 +19,7 @@
     "make": "Exlantix",
     "model": "ET",
     "range_km": 500,
-    "price_nok": 599900,
+    "price_nok": 529900,
     "trunk_space_liters": 546,
     "country": "China"
   },
@@ -27,7 +27,7 @@
     "make": "Hyundai",
     "model": "IONIQ 5",
     "range_km": 570,
-    "price_nok": 539800,
+    "price_nok": 465375,
     "trunk_space_liters": 531,
     "country": "South Korea"
   },
@@ -35,7 +35,7 @@
     "make": "Kia",
     "model": "EV6",
     "range_km": 528,
-    "price_nok": 449900,
+    "price_nok": 479900,
     "trunk_space_liters": 490,
     "country": "South Korea"
   },
@@ -43,7 +43,7 @@
     "make": "MG",
     "model": "IM6",
     "range_km": 545,
-    "price_nok": 399900,
+    "price_nok": 537900,
     "trunk_space_liters": 665,
     "country": "China"
   },
@@ -59,7 +59,7 @@
     "make": "Opel",
     "model": "Grandland",
     "range_km": 524,
-    "price_nok": 438000,
+    "price_nok": 459900,
     "trunk_space_liters": 600,
     "country": "Germany"
   },
@@ -67,7 +67,7 @@
     "make": "Opel",
     "model": "Astra Sports Tourer Electric",
     "range_km": 524,
-    "price_nok": 438000,
+    "price_nok": 399900,
     "trunk_space_liters": 516,
     "country": "Germany"
   },
@@ -75,7 +75,7 @@
     "make": "Peugeot",
     "model": "E-3008",
     "range_km": 527,
-    "price_nok": 470000,
+    "price_nok": 469900,
     "trunk_space_liters": 520,
     "country": "France"
   },
@@ -83,7 +83,7 @@
     "make": "Peugeot",
     "model": "E-5008",
     "range_km": 502,
-    "price_nok": 540000,
+    "price_nok": 519900,
     "trunk_space_liters": 748,
     "country": "France"
   },
@@ -91,7 +91,7 @@
     "make": "Renault",
     "model": "Scenic E-Tech Electric",
     "range_km": 622,
-    "price_nok": 502075,
+    "price_nok": 345900,
     "trunk_space_liters": 545,
     "country": "France"
   },
@@ -99,7 +99,7 @@
     "make": "Skoda",
     "model": "Enyaq",
     "range_km": 530,
-    "price_nok": 417550,
+    "price_nok": 541900,
     "trunk_space_liters": 585,
     "country": "Czech Republic"
   },
@@ -115,7 +115,7 @@
     "make": "Smart",
     "model": "#5",
     "range_km": 540,
-    "price_nok": 499900,
+    "price_nok": 574900,
     "trunk_space_liters": 630,
     "country": "Germany"
   },
@@ -123,7 +123,7 @@
     "make": "Polestar",
     "model": "4",
     "range_km": 620,
-    "price_nok": 549900,
+    "price_nok": 579900,
     "trunk_space_liters": 526,
     "country": "Sweden"
   },
@@ -131,7 +131,7 @@
     "make": "Tesla",
     "model": "Model 3",
     "range_km": 702,
-    "price_nok": 427654,
+    "price_nok": 333217,
     "trunk_space_liters": 595,
     "country": "United States"
   },
@@ -139,7 +139,7 @@
     "make": "Tesla",
     "model": "Model Y",
     "range_km": 622,
-    "price_nok": 525000,
+    "price_nok": 460060,
     "trunk_space_liters": 822,
     "country": "United States"
   },
@@ -147,7 +147,7 @@
     "make": "Volkswagen",
     "model": "ID. Buzz",
     "range_km": 480,
-    "price_nok": 545975,
+    "price_nok": 640200,
     "trunk_space_liters": 1121,
     "country": "Germany"
   },
@@ -155,7 +155,7 @@
     "make": "Volkswagen",
     "model": "ID.4",
     "range_km": 520,
-    "price_nok": 437800,
+    "price_nok": 519900,
     "trunk_space_liters": 543,
     "country": "Germany"
   },
@@ -163,7 +163,7 @@
     "make": "Volkswagen",
     "model": "ID.7 Tourer",
     "range_km": 579,
-    "price_nok": 529000,
+    "price_nok": 642400,
     "trunk_space_liters": 605,
     "country": "Germany"
   },
@@ -171,7 +171,7 @@
     "make": "Zeekr",
     "model": "7X",
     "range_km": 615,
-    "price_nok": 589900,
+    "price_nok": 590500,
     "trunk_space_liters": 539,
     "country": "China"
   },
@@ -179,7 +179,7 @@
     "make": "XPeng",
     "model": "G9",
     "range_km": 540,
-    "price_nok": 549900,
+    "price_nok": 549899,
     "trunk_space_liters": 660,
     "country": "China"
   }
