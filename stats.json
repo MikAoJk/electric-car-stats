@@ -201,6 +201,14 @@
   },
   {
     "make": "Volkswagen",
+    "model": "ID. Tiguan",
+    "range_wltp_km": 454,
+    "price_nok": 469900,
+    "trunk_space_liters": 534,
+    "country": "Germany"
+  },
+  {
+    "make": "Volkswagen",
     "model": "ID.7 Tourer",
     "range_wltp_km": 586,
     "price_nok": 642400,
