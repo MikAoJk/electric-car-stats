@@ -33,14 +33,6 @@
   },
   {
     "make": "Hyundai",
-    "model": "IONIQ 5",
-    "range_wltp_km": 440,
-    "price_nok": 465375,
-    "trunk_space_liters": 531,
-    "country": "South Korea"
-  },
-  {
-    "make": "Hyundai",
     "model": "IONIQ 9",
     "range_wltp_km": 620,
     "price_nok": 749900,
@@ -53,14 +45,6 @@
     "range_wltp_km": 530,
     "price_nok": 459900,
     "trunk_space_liters": 566,
-    "country": "South Korea"
-  },
-  {
-    "make": "Kia",
-    "model": "EV6",
-    "range_wltp_km": 428,
-    "price_nok": 479900,
-    "trunk_space_liters": 490,
     "country": "South Korea"
   },
   {
@@ -96,14 +80,6 @@
     "country": "Germany"
   },
   {
-    "make": "Opel",
-    "model": "Astra Sports Tourer Electric",
-    "range_wltp_km": 413,
-    "price_nok": 399900,
-    "trunk_space_liters": 516,
-    "country": "Germany"
-  },
-  {
     "make": "Peugeot",
     "model": "E-3008",
     "range_wltp_km": 526,
@@ -117,14 +93,6 @@
     "range_wltp_km": 502,
     "price_nok": 519900,
     "trunk_space_liters": 748,
-    "country": "France"
-  },
-  {
-    "make": "Renault",
-    "model": "Scenic E-Tech Electric",
-    "range_wltp_km": 430,
-    "price_nok": 345900,
-    "trunk_space_liters": 545,
     "country": "France"
   },
   {
