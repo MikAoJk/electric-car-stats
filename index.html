@@ -425,7 +425,7 @@
         <div id="error" class="error" style="display: none;"></div>
         
         <div class="range-filter" id="rangeFilter" style="display: none;">
-            <h3>Filter by Minimum Range</h3>
+            <h3><label for="rangeSlider">Filter by Minimum WLTP Range</label></h3>
             <div class="range-slider-container">
                 <input type="range" id="rangeSlider" class="range-slider" min="0" max="1000" value="0">
                 <div class="range-value" id="rangeValue">0 km</div>
@@ -452,7 +452,7 @@
         </div>
         
         <div id="noResults" class="no-results" style="display: none;">
-            No cars match the current filters. Try adjusting the minimum range, trunk space, or country selection.
+            No cars match the current filters. Try adjusting the minimum WLTP range, trunk space, or country selection.
         </div>
         
         <div class="table-container" id="tableContainer" style="display: none;">
@@ -461,7 +461,7 @@
                     <tr>
                         <th>Brand</th>
                         <th>Model</th>
-                        <th class="sortable" data-column="range">Range (km)</th>
+                        <th class="sortable" data-column="range">WLTP Range (km)</th>
                         <th class="sortable" data-column="price">Price (NOK)</th>
                         <th class="sortable" data-column="trunk_space">Trunk Space (L)</th>
 
@@ -499,7 +499,7 @@
         function getSortValue(car, column) {
             switch(column) {
                 case 'range':
-                    return car.range_km;
+                    return car.range_wltp_km;
                 case 'price':
                     return car.price_nok;
                 case 'trunk_space':
@@ -584,12 +584,12 @@
         // Function to create a table row element
         function createTableRow(car) {
             const rowElement = document.createElement('tr');
-            rowElement.setAttribute('data-range', car.range_km);
+            rowElement.setAttribute('data-range', car.range_wltp_km);
             
             rowElement.innerHTML = `
                 <td class="brand-model">${car.make}</td>
                 <td class="brand-model">${car.model}</td>
-                <td class="range">${formatNumber(car.range_km)}</td>
+                <td class="range">${formatNumber(car.range_wltp_km)}</td>
                 <td class="price">${formatCurrency(car.price_nok)}</td>
                 <td>${formatNumber(car.trunk_space_liters)}</td>
             `;
@@ -604,7 +604,9 @@
             
             let filteredCars = allCarData.filter(car => {
                 // Handle null values: include them only if filter is at minimum value
-                const rangeMatches = car.range_km === null ? minRange === parseInt(rangeSlider.min) : car.range_km >= minRange;
+                const rangeMatches = car.range_wltp_km === null
+                    ? minRange === parseInt(rangeSlider.min)
+                    : car.range_wltp_km >= minRange;
                 const trunkSpaceMatches = car.trunk_space_liters === null ? minTrunkSpace === parseInt(trunkSpaceSlider.min) : car.trunk_space_liters >= minTrunkSpace;
                 const countryMatches = selectedCountries.size === 0 || selectedCountries.has(car.country);
                 return rangeMatches && trunkSpaceMatches && countryMatches;
@@ -735,7 +737,7 @@
         // Function to initialize the range slider
         function initializeRangeSlider() {
             // Calculate min and max range from data, filtering out null values
-            const ranges = allCarData.map(car => car.range_km).filter(range => range !== null);
+            const ranges = allCarData.map(car => car.range_wltp_km).filter(range => range !== null);
             const minRange = Math.min(...ranges);
             const maxRange = Math.max(...ranges);
             
