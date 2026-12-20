@@ -1,5 +1,21 @@
 [
   {
+    "make": "Audi",
+    "model": "Q4 e-tron quattro",
+    "range_wltp_km": 544,
+    "price_nok": 499900,
+    "trunk_space_liters": 515,
+    "country": "Germany"
+  },
+  {
+    "make": "BMW",
+    "model": "iX3 50 xDrive Active Edition",
+    "range_wltp_km": 806,
+    "price_nok": 736900,
+    "trunk_space_liters": 520,
+    "country": "Germany"
+  },
+  {
     "make": "BYD",
     "model": "Sealion 7",
     "range_wltp_km": 502,
@@ -32,6 +48,22 @@
     "country": "China"
   },
   {
+    "make": "Ford",
+    "model": "Capri Select Extended Range RWD",
+    "range_wltp_km": 627,
+    "price_nok": 500700,
+    "trunk_space_liters": 572,
+    "country": "United States"
+  },
+  {
+    "make": "Hyundai",
+    "model": "IONIQ 5 Long Range RWD Advanced",
+    "range_wltp_km": 570,
+    "price_nok": 505375,
+    "trunk_space_liters": 520,
+    "country": "South Korea"
+  },
+  {
     "make": "Hyundai",
     "model": "IONIQ 9",
     "range_wltp_km": 620,
@@ -45,6 +77,14 @@
     "range_wltp_km": 530,
     "price_nok": 459900,
     "trunk_space_liters": 566,
+    "country": "South Korea"
+  },
+  {
+    "make": "Kia",
+    "model": "EV6 Exclusive Long Range RWD",
+    "range_wltp_km": 582,
+    "price_nok": 529900,
+    "trunk_space_liters": 511,
     "country": "South Korea"
   },
   {
@@ -65,10 +105,10 @@
   },
   {
     "make": "Mercedes",
-    "model": "EQB 250+",
-    "range_wltp_km": 535,
-    "price_nok": 534517,
-    "trunk_space_liters": 495,
+    "model": "GLB 350 4MATIC (electric)",
+    "range_wltp_km": 601,
+    "price_nok": 639900,
+    "trunk_space_liters": 540,
     "country": "Germany"
   },
   {
@@ -93,6 +133,14 @@
     "range_wltp_km": 502,
     "price_nok": 519900,
     "trunk_space_liters": 748,
+    "country": "France"
+  },
+  {
+    "make": "Renault",
+    "model": "Scenic E-Tech Techno Long Range",
+    "range_wltp_km": 622,
+    "price_nok": 445900,
+    "trunk_space_liters": 545,
     "country": "France"
   },
   {
@@ -197,6 +245,14 @@
     "range_wltp_km": 480,
     "price_nok": 590500,
     "trunk_space_liters": 539,
+    "country": "China"
+  },
+  {
+    "make": "XPeng",
+    "model": "G6 AWD Performance",
+    "range_wltp_km": 510,
+    "price_nok": 519900,
+    "trunk_space_liters": 571,
     "country": "China"
   },
   {
